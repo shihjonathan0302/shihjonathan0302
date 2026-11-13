@@ -9,7 +9,7 @@ My focus is applying data and AI to consumer products
 - B.S. in Technology Applications & Business Administration — National Taiwan Normal University
 - Data Analytics Intern — Fubon Financial: ML-based conversion prediction on 100K+ customer records
 - Finance & Accounting Intern — Volvo Group: financial data migration during corporate merger
-- Solo Founder — Box it Up: surplus-food marketplace for the Asian market
+- Founder — Box it Up: surplus-food marketplace for the Asian market
 
 ## Featured work
 
