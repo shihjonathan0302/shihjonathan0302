@@ -4,7 +4,7 @@ M.S. Applied Analytics student at Columbia University. I work on data analysis, 
 
 ## Projects
 
-**[Music Investment Intelligence](https://github.com/shihjonathan0302/music-investment-intelligence)** · [Live demo](https://music-investment-intelligence.streamlit.app/)  
+**[Music Investment Intelligence](https://github.com/shihjonathan0302/music-investment-intelligence)**
 Data platform built on 15.9M listening events and 205K artist profiles that ranks fast-growing artists. PySpark ETL into PostgreSQL and MongoDB, served through FastAPI and a Streamlit app with search, region and genre filters, and side-by-side comparison. Team project.  
 `Python` `PySpark` `PostgreSQL` `MongoDB` `FastAPI` `Streamlit`
 
